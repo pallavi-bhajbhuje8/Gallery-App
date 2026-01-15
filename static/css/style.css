@@ -1,0 +1,474 @@
+/* General Styles */
+body {
+    background: #ffffff;
+    font-family: 'Georgia', 'Garamond', serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+html, body { 
+    height: 100%;
+}
+
+.site-wrapper { 
+    min-height: 100vh; 
+    display: flex; 
+    flex-direction: column; 
+}
+
+.site-content { 
+    flex: 1 0 auto; 
+    padding-bottom: 0;
+}
+
+/* Navbar Styling */
+.navbar {
+    padding: 1.2rem 0;
+    transition: box-shadow 0.3s ease;
+}
+
+.navbar:hover {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+    font-family: 'Georgia', serif;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+    margin-left: 2rem;
+    letter-spacing: 0.3px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #666 !important;
+}
+
+/* Gallery Header */
+.gallery-header {
+    text-align: center;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 2rem;
+}
+
+.gallery-header h1 {
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.gallery-header p {
+    font-size: 1.1rem;
+    letter-spacing: 0.3px;
+}
+
+/* Product Card Styling */
+.product-card {
+    background: #fff;
+    border: 1px solid #e8e8e8;
+    border-radius: 0;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+    border-color: #d0d0d0;
+}
+
+/* Product Image Wrapper */
+.product-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    background: #f5f5f5;
+}
+
+.product-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    display: block;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0);
+    transition: background 0.3s ease;
+}
+
+.product-card:hover .product-overlay {
+    background: rgba(0,0,0,0.05);
+}
+
+/* Card Body */
+.card-body {
+    padding: 1.8rem 1.5rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.product-title {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.3px;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+.product-card:hover .product-title {
+    color: #000;
+}
+
+.product-price {
+    margin: 0.5rem 0 0 0;
+    color: #555;
+    font-size: 1.3rem;
+    font-family: 'Georgia', serif;
+}
+
+/* Card Actions */
+.card-actions {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+}
+
+.card-actions .btn {
+    flex-grow: 1;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.2px;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-dark {
+    border: 1px solid #333;
+    color: #333;
+}
+
+.btn-outline-dark:hover {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+.btn-outline-danger {
+    border: 1px solid #dc3545;
+    color: #dc3545;
+}
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: #fff;
+    border-color: #dc3545;
+}
+
+.btn-dark {
+    background-color: #333;
+    border-color: #333;
+    border-radius: 0;
+    transition: all 0.3s ease;
+}
+.btn-dark:hover {
+    background-color: #000;
+    border-color: #000;
+}
+
+/* Footer Styling */
+.site-footer {
+    margin-top: auto;
+    border-top: 1px solid #e8e8e8;
+    padding-top:1.0rem;
+    padding-bottom: 1.0rem;
+}
+
+.site-footer p {
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+.site-footer a {
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+    color: #333 !important;
+}
+
+/* Animations */
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.slide-up {
+    animation: slideUp 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(25px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .gallery-header {
+        margin-bottom: 2.5rem;
+    }
+
+    .gallery-header h1 {
+        font-size: 2rem;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 0.5rem 0;
+    }
+
+    .product-image {
+        height: 240px;
+    }
+
+    .card-body {
+        padding: 1.5rem 1rem;
+    }
+
+    .product-title {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .gallery-header p {
+        font-size: 1rem;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .card-body {
+        padding: 1.2rem 1rem;
+    }
+
+    .site-footer {
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .site-footer .row {
+        flex-direction: column;
+    }
+
+    .site-footer .col-md-6:last-child {
+        margin-top: 1rem;
+    }
+}
+
+/* Form Styling */
+.form-header {
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 2rem;
+}
+
+.form-header h1 {
+    font-family: 'Georgia', serif;
+    letter-spacing: 0.5px;
+}
+
+.form-header p {
+    font-size: 1.1rem;
+    letter-spacing: 0.3px;
+}
+
+.form-card {
+    border: 1px solid #e8e8e8;
+    border-radius: 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+.form-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-control {
+    border: 1px solid #d0d0d0;
+    border-radius: 0;
+    font-family: 'Georgia', serif;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #333;
+    box-shadow: 0 0 0 3px rgba(51, 51, 51, 0.08);
+}
+
+.form-label {
+    color: #222;
+    font-size: 1rem;
+    letter-spacing: 0.2px;
+    margin-bottom: 0.5rem;
+}
+
+.form-control::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+.form-control-lg {
+    font-size: 1rem;
+    padding: 0.875rem 1.1rem;
+}
+
+/* Image Upload Area */
+.image-upload-area {
+    position: relative;
+    border: 2px dashed #d0d0d0;
+    border-radius: 0;
+    padding: 2rem 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    background: #fafafa;
+}
+
+.image-upload-area:hover {
+    border-color: #999;
+    background: #f5f5f5;
+}
+
+.image-input {
+    cursor: pointer;
+}
+
+.image-input:focus {
+    box-shadow: none;
+}
+
+.upload-hint {
+    font-size: 0.95rem;
+    pointer-events: none;
+}
+
+.upload-hint i {
+    color: #999;
+    transition: color 0.3s ease;
+}
+
+.image-upload-area:hover .upload-hint i {
+    color: #333;
+}
+
+/* Current Image Preview */
+.current-image-preview {
+    border: 1px solid #e0e0e0;
+    padding: 1.5rem;
+    border-radius: 0;
+    background: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+}
+
+.preview-img {
+    max-width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+    display: block;
+    border-radius: 0;
+}
+
+/* Form Button Styles */
+.form-classic .btn {
+    border-radius: 0;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+    padding: 0.75rem 1.5rem;
+}
+
+.form-classic .btn-dark {
+    background-color: #333;
+    border-color: #333;
+}
+
+.form-classic .btn-dark:hover {
+    background-color: #000;
+    border-color: #000;
+    transform: translateY(-1px);
+}
+
+.form-classic .btn-outline-dark {
+    border: 1.5px solid #333;
+    color: #333;
+}
+
+.form-classic .btn-outline-dark:hover {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .form-header {
+        margin-bottom: 2rem;
+    }
+
+    .form-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .form-card .card-body {
+        padding: 2rem 1.5rem;
+    }
+
+    .d-flex.gap-3 {
+        flex-direction: column;
+    }
+
+    .form-classic .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    .form-classic .btn:last-child {
+        margin-bottom: 0;
+    }
+}
